@@ -1,0 +1,19 @@
+# Exclude other project directories
+presentation/
+support-agent/
+support-api/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Wrangler
+.wrangler/
+
+# Environment variables
+.dev.vars
+
+# TypeScript build info
+*.tsbuildinfo

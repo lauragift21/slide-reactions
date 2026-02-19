@@ -1,0 +1,31 @@
+{
+  "name": "create-slide-reactions-worker",
+  "version": "0.1.0",
+  "description": "Scaffold a Cloudflare Worker backend for slide-reactions",
+  "type": "module",
+  "bin": "./dist/index.js",
+  "files": [
+    "dist",
+    "template"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.0"
+  },
+  "keywords": [
+    "slide-reactions",
+    "cloudflare",
+    "durable-objects",
+    "worker",
+    "create"
+  ],
+  "license": "MIT"
+}
